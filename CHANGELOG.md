@@ -59,4 +59,4 @@ Installer Windows x64 (NSIS).
 - FluidNC: baca dan simpan config.yaml.
 - Periksa file, Kode Otomatis, TLS dan popup M6, Wizard ATC.
 
-Semua versi diuji di controller tiruan dan di mesin dengan UC-100 (GRBL Mythos).
+Tiap versi diuji di controller tiruan. Versi 0.6 juga sudah dipakai memotong di mesin dengan UC-100 (GRBL Mythos). Autolevelling belum diuji di mesin.
