@@ -4,7 +4,7 @@ Sender CNC Urban Creator versi Tauri + Rust (penerus UC CONTROL, fork OpenBuilds
 Installer Windows x64 (NSIS).
 
 ## 0.6.8 (Des 2026)
-**Penting untuk pengguna 0.5.5 dan 0.4.14:** di versi itu, Mulai dari Baris pada bit kedua (GRBL Mythos dengan ATC menyala) bisa memotong dengan kedalaman salah atau berhenti dengan ALARM:4. Diperbaiki di versi ini.
+**Penting untuk pengguna 0.5.5 dan 0.4.14:** di versi itu, Mulai dari Baris pada bit kedua (GRBL Mythos dengan ATC menyala) bisa memotong dengan kedalaman salah atau berhenti dengan ALARM:4. Sudah diperbaiki di versi ini, dan masih diuji bersama kelompok kecil pemakai TLS.
 
 - **Jog:** klik = 1 langkah, tahan = jog terus sampai dilepas. Tombol Jog Kontinu dihapus. Jog tahan berhenti sebelum ujung mesin kalau mesin sudah homing.
 - **Stop dan Esc:** Stop tetap cepat selama file besar dibuka atau dijalankan. Selama mesin bergerak, Esc selalu menghentikan mesin dulu, baru menutup jendela.
@@ -13,6 +13,7 @@ Installer Windows x64 (NSIS).
 - **Simulasi** mengikuti baris G-code. Klik baris di editor untuk melihat posisi bitnya.
 - **Tampilan:** gambar spindle di 3D View, panel Probe dan Kalibrasi XYZ dengan gambar bergerak, 3D View terbuka dari sudut Iso.
 - **Box Creator:** jari kecil tetap mendapat tab, dan sudut panel tidak lagi terpotong.
+- **Ganti bit otomatis dengan TLS (ATC)** diberi label BETA: masih diuji terbatas. Tanpa TLS, biarkan tombol ATC mati (OFF).
 - **Autolevelling** diberi label BETA: coba dulu di udara dan di bahan sisa.
 
 ## 0.5.5 (20 Des 2026)

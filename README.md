@@ -24,7 +24,7 @@ A CNC sender for Windows (64-bit) by Urban Creator, made for the UC-100 controll
 - **Lanjut setelah mati listrik:** Mulai dari Baris, catatan job yang terputus, dan Pulihkan Nol (cadangan nol G54 di PC, 5 catatan terakhir, aktif setelah homing).
 - **Tools tanpa CAM:** Surfacing, Grid, Lubang mur nanas, Uji daya laser, Ubah posisi, Gandakan file, Lubang dan kantong, Box Creator. Hasilnya G-code yang bisa dilihat dulu di tampilan 3D.
 - **Autolevelling (BETA):** probe permukaan benda kerja, lalu tinggi Z job disesuaikan dengan peta itu. Coba dulu di udara dan di bahan sisa.
-- **Probe dan ganti tool:** panel Probe (Z, XYZ pojok, pinggir, tengah, putar) dengan gambar bergerak sesuai urutan geraknya, Wizard ATC, Uji TLS.
+- **Probe dan ganti tool:** panel Probe (Z, XYZ pojok, pinggir, tengah, putar) dengan gambar bergerak sesuai urutan geraknya, Wizard ATC, Uji TLS. Ganti bit dengan TLS masih **BETA** dan diuji terbatas; tanpa TLS, biarkan ATC mati (OFF).
 - **Simulasi:** bit di tampilan 3D mengikuti baris G-code, berguna untuk mencari baris setelah mati listrik.
 - **Periksa File** sebelum jalan: area mesin, baris yang tidak dikenal, ganti tool, peta autolevel.
 - Bahasa Indonesia dan English, mode terang dan gelap.
