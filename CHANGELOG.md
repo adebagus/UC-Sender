@@ -1,8 +1,23 @@
 # UC Sender Pro: riwayat versi
 
 Sender CNC Urban Creator versi Tauri + Rust (penerus UC CONTROL, fork OpenBuilds CONTROL).
-Repo: adebagus/uc-sender-pro (private). Installer Windows x64 (NSIS).
-Catatan: installer dari cloud dibangun dengan target x86_64-pc-windows-gnu (mingw), bukan MSVC.
+Installer Windows x64 (NSIS).
+
+## 0.6.8 (Des 2026)
+**Penting untuk pengguna 0.5.5 dan 0.4.14:** di versi itu, Mulai dari Baris pada bit kedua (GRBL Mythos dengan ATC menyala) bisa memotong dengan kedalaman salah atau berhenti dengan ALARM:4. Diperbaiki di versi ini.
+
+- **Jog:** klik = 1 langkah, tahan = jog terus sampai dilepas. Tombol Jog Kontinu dihapus. Jog tahan berhenti sebelum ujung mesin kalau mesin sudah homing.
+- **Stop dan Esc:** Stop tetap cepat selama file besar dibuka atau dijalankan. Selama mesin bergerak, Esc selalu menghentikan mesin dulu, baru menutup jendela.
+- **USB putus saat job:** satu pesan yang jelas, dan aplikasi mengingatkan bahwa nol harus diset ulang sebelum lanjut.
+- **HP:** kartu Ganti bit, progres job, dan Wizard ATC dari HP. WiFi putus menghentikan jog.
+- **Simulasi** mengikuti baris G-code. Klik baris di editor untuk melihat posisi bitnya.
+- **Tampilan:** gambar spindle di 3D View, panel Probe dan Kalibrasi XYZ dengan gambar bergerak, 3D View terbuka dari sudut Iso.
+- **Box Creator:** jari kecil tetap mendapat tab, dan sudut panel tidak lagi terpotong.
+- **Autolevelling** diberi label BETA: coba dulu di udara dan di bahan sisa.
+
+## 0.5.5 (20 Des 2026)
+- Jog dari HP lewat QR dengan PIN, Pulihkan Nol, Box Creator, Lubang dan kantong, Gandakan file.
+- Pengaturan GRBL dengan tombol Info, Autolevelling dalam bahasa Inggris.
 
 ## 0.4.14 (19 Des 2026)
 - Ukur Bit dihapus, tool change kembali ke ATC biasa (firmware Mythos yang mengukur di M6).
@@ -44,5 +59,4 @@ Catatan: installer dari cloud dibangun dengan target x86_64-pc-windows-gnu (ming
 - FluidNC: baca dan simpan config.yaml.
 - Periksa file, Kode Otomatis, TLS dan popup M6, Wizard ATC.
 
-Semua versi diuji di controller tiruan; uji mesin oleh Ade di UC-100 (GRBL Mythos 53c).
-Daftar uji lengkap: TEST.md.
+Semua versi diuji di controller tiruan dan di mesin dengan UC-100 (GRBL Mythos).
